@@ -1,8 +1,8 @@
 # The World Today — Thursday 26 November 2026
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
-[![Bounty](https://make.fun/bounty/news-image-20261126/badge.svg)](https://make.fun/bounty/news-image-20261126)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/aurorabelle788/news-image-20261126-v1/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/aurorabelle788/news-image-20261126-v1/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 Sum up 26 November's world news in one image — entry for the
 [news-image-20261126 bounty](https://make.fun/bounty/news-image-20261126).
